@@ -14,6 +14,6 @@ contents of this wiki :
 * * [Configurations changes in code](https://github.com/jaltantra/Jaltantra_loop/wiki/Configurations-changes-in-code)
 * [Setup Miniconda environment (for python scripts)](https://github.com/jaltantra/Jaltantra_loop/wiki/Setup-Miniconda-environment-(for-python-scripts))
 * [Install PyCharm](https://github.com/jaltantra/Jaltantra_loop/wiki/Install-PyCharm)
-* [Configurations change for the loop code](https://github.com/jaltantra/Jaltantra_loop/wiki/Configurations-change-for-the-loop-code)
+* * [Configurations change for the loop code](https://github.com/jaltantra/Jaltantra_loop/wiki/Configurations-change-for-the-loop-code)
 * [Install AMPL](https://github.com/jaltantra/Jaltantra_loop/wiki/Install-AMPL)
 * [Install GAMS](https://github.com/jaltantra/Jaltantra_loop/wiki/Install-GAMS)
