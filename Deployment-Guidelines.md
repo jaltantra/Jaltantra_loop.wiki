@@ -1,5 +1,5 @@
 * Go to Index.html
-* * search for "/optimizer"
+* * Search for "/optimizer"
 * * change `/jaltantra_loop/optimizer` to `/jaltantra_loop_dev_v3/optimizer`
 
 * Go to Edit configurations near build sign
