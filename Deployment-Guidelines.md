@@ -1,16 +1,16 @@
 * Go to Index.html
-* * Search for "/optimizer"
-* * change `/jaltantra_loop/optimizer` to `/jaltantra_loop_dev_v3/optimizer`
+    * Search for "/optimizer"
+    * change `/jaltantra_loop/optimizer` to `/jaltantra_loop_dev_v3/optimizer`
 
 * Go to Edit configurations near build sign
-* * change the URL to `http://localhost:8090/jaltantra_loop_dev_v3`
-* * Go to deployment section and change the application context to `/jaltantra_loop_dev_v3`
+    * change the URL to `http://localhost:8090/jaltantra_loop_dev_v3`
+    * Go to deployment section and change the application context to `/jaltantra_loop_dev_v3`
 
 * Go to optimizer.java file
-* * change the value of SOLVER_ROOT_DIR to `/home/deploy/dev_v3`
+    * change the value of SOLVER_ROOT_DIR to `/home/deploy/dev_v3`
 
 * Go to CalculateNetworkCost_JaltantraLauncher.sh file in Jaltantra ode and Scripts
-* * change the value of MINICONDA_HOME to `/home/fenil/miniconda3`
+    * change the value of MINICONDA_HOME to `/home/fenil/miniconda3`
 
 * Go to  File -> project structure -> artifacts -> Type -> Web Application archive
 
@@ -22,7 +22,7 @@
 
 * Give execution permission to the Python and Bash scripts on the server
 
-    cd /home/fenil/mtp/
-    chmod +x 'CalculateNetworkCost.py' 'CalculateNetworkCost_ExtractResultFromAmplOutput.py' 'CalculateNetworkCost_JaltantraLauncher.sh' 
-    'output_table_extractor_baron.sh' 'output_table_extractor_octeract.sh'
+        cd /home/fenil/mtp/
+        chmod +x 'CalculateNetworkCost.py' 'CalculateNetworkCost_ExtractResultFromAmplOutput.py' 'CalculateNetworkCost_JaltantraLauncher.sh' 
+        'output_table_extractor_baron.sh' 'output_table_extractor_octeract.sh'
 * Upload the war file at http://10.129.6.131:8080/manager/html/list (search WAR file to deploy on this page to get to the place to upload the war file)
