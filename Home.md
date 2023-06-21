@@ -17,3 +17,4 @@ contents of this wiki :
 * * [Configurations change for the loop code](https://github.com/jaltantra/Jaltantra_loop/wiki/Configurations-change-for-the-loop-code)
 * [Install AMPL](https://github.com/jaltantra/Jaltantra_loop/wiki/Install-AMPL)
 * [Install GAMS](https://github.com/jaltantra/Jaltantra_loop/wiki/Install-GAMS)
+* [Deployment Guidelines](https://github.com/jaltantra/Jaltantra_loop/wiki/Deployment-Guidelines)
