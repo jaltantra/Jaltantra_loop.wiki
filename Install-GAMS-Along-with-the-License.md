@@ -5,6 +5,14 @@
 * Watch https://www.youtube.com/watch?v=nrJD45C79vI&ab_channel=GAMSLessons   this video to download and install gams using terminal 
 
 * If want to buy the license: https://www.gams.com/buy_gams/ 
+
+* Buy the commercial license, by following the below steps:
+    * Contact our sales team at [community@gams.com](mailto:community@gams.com) to request a community license, and provide the following information:
+        Your first and last name
+        Institutional email address (e.g. ".edu")
+        Name of the University
+        Your department
+        Your position (e.g. PhD-student, lecturer, etc.)
 		
 **OR**
 
