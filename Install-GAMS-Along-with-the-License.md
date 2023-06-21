@@ -8,6 +8,7 @@
 
 * Buy the commercial license, by following the below steps:
     * Contact our sales team at [community@gams.com](mailto:community@gams.com) to request a community license, and provide the following information:
+
         Your first and last name
         Institutional email address (e.g. ".edu")
         Name of the University
