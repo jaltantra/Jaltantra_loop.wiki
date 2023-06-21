@@ -16,5 +16,5 @@ contents of this wiki :
 * [Install PyCharm](https://github.com/jaltantra/Jaltantra_loop/wiki/Install-PyCharm)
   * [Configurations change for the loop code](https://github.com/jaltantra/Jaltantra_loop/wiki/Configurations-change-for-the-loop-code)
 * [Install AMPL](https://github.com/jaltantra/Jaltantra_loop/wiki/Install-AMPL)
-* [Install GAMS](https://github.com/jaltantra/Jaltantra_loop/wiki/Install-GAMS)
+* [Install GAMS Along with the License](https://github.com/jaltantra/Jaltantra_loop/wiki/Install-GAMS-Along-with-the-License)
 * [Deployment Guidelines](https://github.com/jaltantra/Jaltantra_loop/wiki/Deployment-Guidelines)
