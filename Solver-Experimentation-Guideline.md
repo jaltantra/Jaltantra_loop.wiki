@@ -59,3 +59,9 @@ command `ampl_lic restart` <br>
 * Refer : https://dev.ampl.com/help/floating-licenses/installation.html <br>
 
 # GAMS Solver Experimentation Guideline
+ If you have not installed the solver then refer to [Install-GAMS-Along-with-the-License](https://github.com/jaltantra/Jaltantra_loop/wiki/Install-GAMS-Along-with-the-License)
+* Go to the following directory: `cd /opt/gams/gams42.3_linux_x64_64_sfx/`. <br>
+    **Note**: check the version of the gams by going to the following directory: `cd /opt/gams/` and see the name of the file, copy it ans paste it into the above path
+
+* Type: `./gams <file_name.gms> <solver_options>`
+    
