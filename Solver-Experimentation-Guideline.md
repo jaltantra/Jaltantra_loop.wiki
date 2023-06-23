@@ -63,5 +63,22 @@ command `ampl_lic restart` <br>
 * Go to the following directory: `cd /opt/gams/gams42.3_linux_x64_64_sfx/`. <br>
     **Note**: check the version of the gams by going to the following directory: `cd /opt/gams/` and see the name of the file, copy it ans paste it into the above path
 
-* Type: `./gams <file_name.gms> <solver_options>`
+* Type: `./gams <file_name.gms> <solver_options>` after this an output file having extension of .lst file will get created 
+
+* You can change the default solver for minlp by typing the following code: `./gamsinst` and make sure you have followed the following path : 
+  * Create the license file gamslice.txt in a directory GAMS searches to find a license or use the corresponding GAMS Studio dialog. The license file is nowadays sent via email, with instructions. You can also request a demo license from http://www.gams.com/download .
+    * GAMS searches a couple of system wide and user specific[ standard locations ](https://www.gams.com/latest/docs/UG_STANDARD_LOCATIONS.html) for a license file.
+
+  * Change to the GAMS system directory and run the program ./gamsinst. It will prompt you for default solvers to be used for each class of models. If possible, choose solvers you have licensed since unlicensed solvers will only run in demonstration mode. These solver defaults can be changed or overridden by:
+    * rerunning ./gamsinst and resetting the default values
+    * setting a command line default, e.g., gams trnsport lp=soplex
+    * an option statement in the GAMS model, e.g: option lp=soplex;
+ 
+  * Add the GAMS system directory to your path 
+  `PATH=$PATH:/opt/gams/gams24.3_linux_x64_64_sfx`
+
+
+  * To test the installation, log in as a normal user and run a few models from your home directory, but not the GAMS system directory:
+
+  * If you move the GAMS system to another directory, remember to rerun ./gamsinst. It is also good practice to rerun ./gamsinst when you change your license file if this has changed the set of licensed solvers.
     
