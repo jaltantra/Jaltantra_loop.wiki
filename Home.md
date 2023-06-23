@@ -18,3 +18,4 @@ contents of this wiki :
 * [Install AMPL](https://github.com/jaltantra/Jaltantra_loop/wiki/Install-AMPL)
 * [Install GAMS Along with the License](https://github.com/jaltantra/Jaltantra_loop/wiki/Install-GAMS-Along-with-the-License)
 * [Deployment Guidelines](https://github.com/jaltantra/Jaltantra_loop/wiki/Deployment-Guidelines)
+* [Solver Experimentation Guideline](https://github.com/jaltantra/Jaltantra_loop/wiki/Solver-Experimentation-Guideline)
