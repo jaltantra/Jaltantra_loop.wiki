@@ -13,3 +13,10 @@
         ./ampl
 
 * Now your AMPL program should start running in your terminal. 
+
+
+* if knitro and other solver are not running 
+ download ampl from
+ https://drive.google.com/file/d/1UUB_6uruiiYYp5aR9PmC43BclL6G4vdd/view?usp=sharing
+
+and replace in Jaltantra-Code-Scripts folder
