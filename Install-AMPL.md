@@ -20,3 +20,9 @@
  https://drive.google.com/file/d/1UUB_6uruiiYYp5aR9PmC43BclL6G4vdd/view?usp=sharing
 
 and replace in Jaltantra-Code-Scripts folder
+
+
+* If license is not working 
+- make sure server ampl directory have the file 'ampl.netlic' file
+- If its not there check for '2022-03-*ampl.netlic' and rename it to 'ampl.netlic' in the server
+- You need to do this settings in the local machine
