@@ -1,6 +1,7 @@
 "Download and Install" the "Ultimate IntelliJ IDEA" from https://www.jetbrains.com/idea/download/ for your Operating System
 
 **Use IntelliJ 2021  **
+`https://download.jetbrains.com/idea/ideaIU-2022.1.4.tar.gz`
 
 The steps for each Operating System differ. Please refer to the link below for details.
 
