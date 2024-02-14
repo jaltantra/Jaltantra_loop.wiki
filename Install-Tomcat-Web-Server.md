@@ -51,7 +51,7 @@ Open Terminal and write command the following commands:<br>
     sudo mkdir /opt/tomcat
     wget paste the copied link
 
-Example : wget https://dlcdn.apache.org/tomcat/tomcat-9/v9.0.75/bin/apache-tomcat-9.0.75.tar.gz
+Example : wget https://dlcdn.apache.org/tomcat/tomcat-9/v9.0.85/bin/apache-tomcat-9.0.85.tar.gz
 
     sudo tar xzvf apache-tomcat-9*tar.gz -C /opt/tomcat --strip-components=1
 
