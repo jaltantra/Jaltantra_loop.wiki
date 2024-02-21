@@ -26,3 +26,11 @@
         chmod +x 'CalculateNetworkCost.py' 'CalculateNetworkCost_ExtractResultFromAmplOutput.py' 'CalculateNetworkCost_JaltantraLauncher.sh' 
         'output_table_extractor_baron.sh' 'output_table_extractor_octeract.sh'
 * Upload the war file at http://10.129.6.131:8080/manager/html/list (search WAR file to deploy on this page to get to the place to upload the war file)
+
+
+# Tomcat Permission issue after Deployment
+It may be found that, at server tomcat does not have permission to invoke bash.
+- might get the error "PID file not generated. Sleeping for 1 second..."
+- To solve this you need to enable the permissions for tomcat to invoke bash
+- ` sudo chsh -s /bin/bash tomcat `
+
