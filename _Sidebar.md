@@ -15,3 +15,4 @@
 * [Solver Experimentation Guideline](https://github.com/jaltantra/Jaltantra_loop/wiki/Solver-Experimentation-Guideline)
 * [Production Guidelines](https://github.com/jaltantra/Jaltantra_loop/wiki/Production-Guidelines)
 * [Sample excel Input files](https://github.com/jaltantra/Jaltantra_loop/wiki/Sample-excel-input-files)
+* [Private doc link](https://github.com/jaltantra/Jaltantra_loop/wiki/Private-doc-link)
